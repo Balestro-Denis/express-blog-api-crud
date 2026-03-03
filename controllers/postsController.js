@@ -11,7 +11,7 @@ function show(req, res) {
   const post = posts.find((p) => p.id === id);
   res.json(posts);
 }
-
+//
 // CREATE
 function store(req, res) {
   res.send("Creazione nuovo post");
