@@ -14,6 +14,7 @@ function show(req, res) {
 //
 // CREATE
 function store(req, res) {
+  console.log(req.body);
   res.send("Creazione nuovo post");
 }
 
