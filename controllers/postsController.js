@@ -14,8 +14,14 @@ function show(req, res) {
 //
 // CREATE
 function store(req, res) {
-  console.log(req.body);
-  res.send("Creazione nuovo post");
+  const newPost = {
+    id: posts.length + 1,
+    title: req.body.title,
+    content: req.body.content,
+    image: req.body.image,
+  };
+  posts.push(newPost);
+  res.status(201).json(newPost);
 }
 
 // UPDATE
